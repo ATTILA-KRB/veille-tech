@@ -5,9 +5,151 @@
     <link>https://attila-krb.github.io/veille-tech</link>
     <description>Digest quotidien de veille technologique, genere automatiquement.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:02:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:01:45 +0000</lastBuildDate>
     <atom:link href="https://attila-krb.github.io/veille-tech/feed.xml" rel="self" type="application/rss+xml" />
         <item>
+      <title>Veille tech — 2026-12-24</title>
+      <link>https://attila-krb.github.io/veille-tech/#veille-2026-12-24</link>
+      <guid isPermaLink="false">veille-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<h1>Veille tech — 2026-12-24</h1>
+<p>Fenetre : 24 h · 69 items collectes</p>
+<h2>🔐 Cyber</h2>
+<p><strong>ServiceNow – Zero-day exploité sur la plateforme AI</strong>
+Un zero-day actif sur ServiceNow AI Platform permet des attaques en cours. Impact : ServiceNow étant largement déployé dans les processus GxP (gestion des incidents, change management), un patch d'urgence est requis avant toute remise en service.
+🔗 https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</p>
+<p><strong>Quantum CatDV – Deux zero-days exploités pour créer des comptes admin</strong>
+Des attaquants exploitent deux failles non patchées dans Quantum CatDV pour obtenir des droits administrateur et écrire des fichiers arbitraires. Impact : CatDV est utilisé en gestion d'assets numériques dans certains environnements pharma ; toute instance exposée doit être isolée immédiatement.
+🔗 https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</p>
+<p><strong>Ivanti – Persistence via App Secrets Microsoft après breach</strong>
+Les attaquants ayant compromis Ivanti ont ensuite utilisé des secrets d'application créés par leurs soins pour s'authentifier sur des tenants Microsoft. Impact : Signal fort pour auditer les App Registrations Azure AD/Entra ID dans les environnements hybrides pharma, en particulier les intégrations Ivanti/M365.
+🔗 https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</p>
+<p><strong>Anthropic AI Scanner – 21 337 failles corrigées dans l'open source</strong>
+L'outil de scan IA d'Anthropic a permis d'identifier et de corriger plus de 21 000 vulnérabilités dans des projets open source. Impact : Opportunité concrète d'intégrer des scanners IA dans les pipelines CI/CD des équipes de développement pharma pour sécuriser les librairies tierces utilisées en environnement réglementé.
+🔗 https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers-patched-21337-flaws-found-by-its-ai-scanner/</p>
+<p><strong>Grafana – Faille critique d'exécution de code arbitraire via SQL Expressions</strong>
+Un utilisateur avec le rôle "Viewer" peut exécuter du code arbitraire via les SQL Expressions de Grafana ; patch disponible. Impact : Grafana est fréquemment utilisé pour le monitoring d'infrastructures de production pharma ; la mise à jour est critique, surtout dans les environnements où des tiers ont un accès en lecture.
+🔗 https://thehackernews.com/2026/12/grafana-patches-critical-sql-expressions-flaw-that-could-let-viewers-execute-arbitrary-code/</p>
+<p><strong>DNSSEC – Faille permettant de faire authentifier de fausses réponses DNS</strong>
+Une faille dans l'implémentation DNSSEC permet de tromper des résolveurs DNS majeurs pour qu'ils acceptent des réponses forgées. Impact : Risque d'empoisonnement DNS ciblant des services cloud pharma ou des portails partenaires/CRO ; revue des configurations DNSSEC des zones critiques recommandée.
+🔗 https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major-dns-resolvers-into-authenticating-forged-answers/</p>
+<hr />
+<h2>💻 IT / Tech</h2>
+<p><strong>AI Agents – 3 méthodes pour éviter les comportements non contrôlés</strong>
+Des développeurs partagent trois approches techniques pour contraindre les agents IA et prévenir les actions non autorisées. Impact : Directement applicable à tout déploiement d'agents IA dans des workflows pharma (automatisation réglementaire, analyse de données cliniques) où la traçabilité et le contrôle sont des exigences GxP.
+🔗 https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/</p>
+<p><strong>Perplexity for Engineering – Moteur de recherche IA orienté développeurs</strong>
+Perplexity lance une offre dédiée aux équipes d'ingénierie avec recherche contextuelle sur bases de code et documentation technique. Impact : Outil potentiellement utile pour les équipes de développement d'applications réglementées, à évaluer sur les aspects confidentialité des données avant tout usage sur du code propriétaire.
+🔗 https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</p>
+<p><strong>Firecracker vs. GVisor – Comparatif pour sandboxes d'agents IA</strong>
+Analyse technique comparative des deux technologies d'isolation légère pour l'exécution sécurisée d'agents IA. Impact : Référence utile pour les architectes souhaitant déployer des agents IA en environnement isolé et auditable, cohérent avec les exigences de validation des systèmes informatisés (GAMP 5).
+🔗 https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</p>
+<p><strong>Neon vs. Opus – Benchmark terrain sur les LLMs de coding</strong>
+Retour d'expérience comparatif entre deux LLMs de génération de code sur des critères non couverts par les benchmarks standards. Impact : Éclairage concret pour le choix d'outils de développement assisté par IA dans les projets IT pharma, au-delà des métriques marketing.
+🔗 https://devin.ai/blog/neon-vs-opus</p>
+<hr />
+<h2>💊 Pharma / Santé</h2>
+<p><strong>FDA – Poussée de modernisation des essais cliniques en fin d'année</strong>
+La FDA publie une série d'initiatives de modernisation des essais cliniques (décentralisation, digital endpoints, IA). Impact : Signal réglementaire fort pour anticiper les évolutions des soumissions et adapter les systèmes de gestion des données cliniques (EDC, eTMF) aux nouvelles attentes de la FDA dès 2027.
+🔗 https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/</p>
+<p><strong>Portabilité des données de santé IA – Enjeu de conformité émergent</strong>
+Un éditorial pointe l'absence de cadre pour la portabilité des historiques de santé stockés par les chatbots IA médicaux. Impact : Anticipe un risque de conformité pour les applications IA patient (adherence, support diagnostique) déployées en pharma, en particulier vis-à-vis du RGPD et des futures exigences EHDS (European Health Data Space).
+🔗 https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/</p>
+<hr />
+<h2>👁️ À surveiller</h2>
+<ol>
+<li>
+<p><strong>Escalade des attaques AI-assistées sur infrastructures IT</strong> (Carnegie Mellon, Duke, InfraTrust) : la combinaison IA + exploitation de failles réseau marque une hausse de sophistication ; surveiller les bulletins CISA et adapter les plans de réponse à incident.</p>
+</li>
+<li>
+<p><strong>Zero-days sur plateformes d'entreprise GxP-critiques</strong> (ServiceNow, Ivanti) : deux vecteurs d'attaque actifs touchant des outils au cœur des processus qualité et IT pharma ; suivre les correctifs et vérifier les politiques de patch management en période de congés.</p>
+</li>
+<li>
+<p><strong>Réglementation IA en santé / essais cliniques</strong> (FDA modernization + portabilité IA santé) : convergence entre innovation IA et exigences réglementaires en accélération ; identifier en interne les systèmes concernés par les nouvelles directives FDA avant les soumissions 2027.</p>
+</li>
+</ol>
+<hr />
+<h2>Annexe : collecte brute</h2>
+<h3>Cyber</h3>
+<ul>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/">Casio says Yotpo breach exposed 1.35 million customer records</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks">Carnegie Mellon, Duke Face AI-Assisted Cyberattacks</a> — Dark Reading</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">W3C resets all account passwords after hackers breach its systems</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html">Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">InfraTrust warns of exploited network device flaws, AI-powered attacks</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">Game marketplace itch.io discloses data breach affecting early users</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA Adds Four Known Exploited Vulnerabilities to Catalog</a> — CISA Advisories</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/">Financial services giant Voya discloses data breach affecting advisors</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html">Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</a> — The Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/">ServiceNow warns of AI Platform zero-day exploited in attacks</a> — BleepingComputer</li>
+<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</a> — The Hacker News</li>
+<li><a href="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</a> — Dark Reading</li>
+<li><a href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</a> — The Hacker News</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/">Australian agencies pause online services over holidays to thwart hackers</a> — BleepingComputer</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</a> — BleepingComputer</li>
+<li><a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">'SyncPress' Campaign Kicks Off WordPress Attackapalooza</a> — Dark Reading</li>
+<li><a href="https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html">Why Helpdesk Verification Has to Work Both Ways</a> — The Hacker News</li>
+<li><a href="https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/">Man pleads guilty to laundering crypto stolen in $190 million heist</a> — BleepingComputer</li>
+<li><a href="https://isc.sans.edu/diary/rss/33650">Wireshark's Process Metadata Capture, (Wed, Dec 23rd)</a> — SANS ISC</li>
+<li><a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html">WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</a> — The Hacker News</li>
+</ul>
+<h3>IT / Tech</h3>
+<ul>
+<li><strong>[priorité]</strong> <a href="https://devin.ai/blog/neon-vs-opus">Neon vs. Opus: we measured what benchmarks can't tell you</a> — Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331">Developers share 3 ways to keep your AI agents from going rogue</a> — The Register</li>
+<li><strong>[priorité]</strong> <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Perplexity for Engineering</a> — Hacker News</li>
+<li><strong>[priorité]</strong> <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Firecracker vs. GVisor for AI Agent Sandboxes</a> — Hacker News</li>
+<li><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a> — Hacker News</li>
+<li><a href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/">Did OpenAI just ban Codex from composing music through code?</a> — Hacker News</li>
+<li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a> — Hacker News</li>
+<li><a href="https://news.ycombinator.com/item?id=51031812">Warn HN: Vultr server down for 3 days, support unreachable</a> — Hacker News</li>
+<li><a href="https://nissestyrelsen.dk/en/index.html">Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</a> — Hacker News</li>
+<li><a href="https://micjm.com/blog/opus-5.6-most-condescending/">Opus 5.6 passes Opus 5.5 as most condescending model</a> — Hacker News</li>
+<li><a href="https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/">DOSember 2026: Super VGA and the Edge of Yesterday</a> — Hacker News</li>
+<li><a href="https://lithowar.com/stand-with-asml/">I Stand with ASML</a> — Hacker News</li>
+<li><a href="https://runbeyondreality.com/">Ono-Sendai Model 7</a> — Hacker News</li>
+<li><a href="https://pion.ly/blog/the-tragedy-of-webrtc/">The Tragedy of WebRTC</a> — Hacker News</li>
+<li><a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e">DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</a> — Hacker News</li>
+<li><a href="https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/">Exercise does not cause atrial fibrillation in men, new research suggests</a> — Hacker News</li>
+<li><a href="https://pagedout.institute/download/PagedOut_010.pdf">Paged Out Issue #10 [pdf]</a> — Hacker News</li>
+<li><a href="https://hexagonmath.org/2612.06298v1">Integer Factorization Reduces to Finding Nash Equilibrium</a> — Hacker News</li>
+<li><a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</a> — Hacker News</li>
+<li><a href="https://longnow.org/ideas/digital-monasticism-benedict-john-last/">The Technobenedictine Way</a> — Hacker News</li>
+<li><a href="https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310">Nvidia appoints interim crisis team for the next time something goes Huang</a> — The Register</li>
+<li><a href="https://quin.fyi/posts/skymall.html">What happened to SkyMall's IP addresses?</a> — Hacker News</li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288">Train schedule board derails to demand an update</a> — The Register</li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272">SpaceX ticks full recovery off its Starship list</a> — The Register</li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224">Former Acorn bigwig on taking the BBC Micro to market</a> — The Register</li>
+<li><a href="https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666">Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice</a> — The Register</li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382">A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde</a> — The Register</li>
+</ul>
+<h3>Pharma / Santé</h3>
+<ul>
+<li><strong>[priorité]</strong> <a href="https://endpoints.news/the-fdas-end-of-year-trial-modernization-push/">The FDA's end-of-year trial modernization push</a> — Endpoints News</li>
+<li><strong>[priorité]</strong> <a href="https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss">Opinion: Your AI remembers your health history. Can you take it with you?</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss">Scientists show a surgery could help prosthetics feel like a natural extension of the body</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss">New vaccine tested in mice may prevent stomach cancer</a> — STAT News</li>
+<li><a href="https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/">MediciNova's stock falls on ALS result; Grail offering raises $403M</a> — Endpoints News</li>
+<li><a href="https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss">STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss">STAT+: AstraZeneca licenses RNA therapy for respiratory diseases</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss">How health insurance decides who deserves care and coverage</a> — STAT News</li>
+<li><a href="https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss">STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss">Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/?utm_campaign=rss">Alan Behm had health insurance through his truck driving job. It failed him when he needed it most</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch/?utm_campaign=rss">3 numbers to watch in the struggle against chronic disease</a> — STAT News</li>
+<li><a href="https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news/?utm_campaign=rss">STAT’s most memorable photos of 2026</a> — STAT News</li>
+</ul>]]></description>
+    </item>
+    <item>
       <title>Veille tech — 2026-12-23</title>
       <link>https://attila-krb.github.io/veille-tech/#veille-2026-12-23</link>
       <guid isPermaLink="false">veille-2026-12-23</guid>
@@ -5170,237 +5312,6 @@ Le CEO de Novartis, également administrateur d'Anthropic, articule une vision o
 <li><a href="https://www.fiercebiotech.com/biotech/bausch-lomb-and-celldex-rocked-phase-2-flops"><a href="https://www.fiercebiotech.com/biotech/bausch-lomb-and-celldex-rocked-phase-2-flops" hreflang="en">Bausch + Lomb and Celldex rocked by respective phase 2 flops</a></a> — Fierce Biotech</li>
 <li><a href="https://www.fiercebiotech.com/cro/crown-stays-put-204m-adicon-deal-collapses"><a href="https://www.fiercebiotech.com/cro/crown-stays-put-204m-adicon-deal-collapses" hreflang="en">Crown Biosciences stays put as $204M Adicon deal falls through</a></a> — Fierce Biotech</li>
 <li><a href="https://www.fiercebiotech.com/biotech/vaccine-biotech-evaxion-progressing-only-oncology-assets-rd-refocus"><a href="https://www.fiercebiotech.com/biotech/vaccine-biotech-evaxion-progressing-only-oncology-assets-rd-refocus" hreflang="en">Vaccine biotech Evaxion halts infectious disease, autoimmune work to focus on oncology</a></a> — Fierce Biotech</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>Veille tech — 2026-11-24</title>
-      <link>https://attila-krb.github.io/veille-tech/#veille-2026-11-24</link>
-      <guid isPermaLink="false">veille-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<h1>Veille tech — 2026-11-24</h1>
-<p>Fenetre : 24 h · 143 items collectes</p>
-<h2>🔐 Cyber &amp; Sécurité</h2>
-<p><strong>AI Agents exploitent des failles en 11 minutes (root access)</strong>
-Les agents IA autonomes sont désormais capables de passer de la découverte d'une vulnérabilité à un accès root en moins de 11 minutes. Impact : les fenêtres de remédiation traditionnelles (cycles de patch mensuels) deviennent insuffisantes dans les environnements GxP et OT pharma.
-🔗 https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</p>
-<p><strong>MONAI Label Zero-Day activement exploité par des agents IA</strong>
-La bibliothèque MONAI Label (framework d'IA médicale open source) est touchée par un zero-day exploité dans la nature. Impact direct : tout environnement R&amp;D ou imagerie clinique utilisant MONAI doit être audité en urgence ; risque d'intégrité des données d'entraînement.
-🔗 https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</p>
-<p><strong>Microsoft Azure : faille exploitée pour vol de credentials API</strong>
-Une vulnérabilité Azure a permis à des attaquants de dérober des clés API de clients. Impact : les pipelines cloud pharma (Azure ML, stockage de données cliniques) sont exposés ; revue immédiate des permissions et rotation des secrets recommandée.
-🔗 https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/</p>
-<p><strong>OpenRouter écarte des fournisseurs IA pour fuites de prompts et secrets</strong>
-Des providers IA connectés à OpenRouter ont exposé des prompts système et des clés secrètes. Impact : risque de fuite de propriété intellectuelle (formulations, protocoles cliniques) pour les équipes utilisant des LLM via des agrégateurs tiers.
-🔗 https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/</p>
-<p><strong>CISA : deux nouvelles vulnérabilités ajoutées au catalogue KEV (dont Cisco RCE)</strong>
-La CISA confirme l'exploitation active d'une faille RCE critique sur Cisco Expressway. Impact : les infrastructures réseau pharma s'appuyant sur des équipements Cisco doivent appliquer les correctifs en urgence, conformément aux exigences de patch management GxP.
-🔗 https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog</p>
-<p><strong>ScreenConnect exploité pour hijack de postes MSP sans avertissement</strong>
-Des attaquants exploitent une faille critique dans ScreenConnect pour prendre le contrôle de machines de techniciens MSP. Impact : les prestataires infogérance gérant des systèmes validés (LIMS, MES) représentent un vecteur d'attaque tiers à inclure dans les évaluations fournisseurs (qualification URS/SOC2).
-🔗 https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html</p>
-<hr />
-<h2>💻 IT / Tech (applicables au contexte pharma)</h2>
-<p><strong>OpenAI + Cisco : outil eBPF/IA pour bloquer les exploits avant le patch</strong>
-OpenAI et Cisco proposent un plugin noyau Linux basé sur eBPF et IA pour neutraliser des exploits sans attendre un patch officiel. Impact : approche prometteuse pour les systèmes Linux en environnement GxP où les cycles de qualification ralentissent les mises à jour correctives.
-🔗 https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html</p>
-<p><strong>CrowdStrike acquiert Zscaler dans une opération majeure orientée IA</strong>
-Le rapprochement CrowdStrike-Zscaler unifie EDR et SASE sous une plateforme IA commune. Impact : convergence accélérée de la sécurité endpoint et réseau ; à considérer dans les prochains appels d'offres sécurité pour les environnements hybrides pharma (site industriel + cloud).
-🔗 https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal</p>
-<p><strong>Anthropic / Claude résout un problème mathématique complexe (preuve de 250 000 pages)</strong>
-Claude a généré une démonstration mathématique valide mais non lisible par un humain (250k pages). Impact : illustre à la fois la puissance et les limites d'explicabilité des LLM — pertinent pour l'usage de l'IA dans les soumissions réglementaires où la traçabilité du raisonnement est exigée (ICH E9, 21 CFR Part 11).
-🔗 https://www.theregister.com/ai-and-ml/2026/11/24/anthropic-says-claude-solved-an-age-old-math-problem-but-the-written-proof-is-250000-pages-of-slop/5311775</p>
-<p><strong>Rapport post-incident Microsoft : lacunes de test révélées lors de la méga-panne</strong>
-L'analyse post-mortem de la grande panne Microsoft met en évidence des insuffisances dans les procédures de test avant déploiement. Impact : argument concret pour renforcer les clauses de résilience et de continuité de service dans les contrats SaaS pharma (notamment M365, Azure).
-🔗 https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656</p>
-<p><strong>Latent Introspection : les LLM peuvent détecter des injections de concepts antérieures</strong>
-Une étude arxiv démontre que les LLM peuvent auto-détecter des manipulations de contexte passées. Impact : piste concrète pour améliorer la robustesse des agents IA utilisés en pharmacovigilance ou analyse de données cliniques face aux attaques de type prompt injection.
-🔗 https://arxiv.org/abs/2602.20031</p>
-<hr />
-<h2>💊 Pharma / Santé &amp; IA</h2>
-<p><strong>Isomorphic Labs (DeepMind) intègre Merck à son programme de drug discovery IA</strong>
-Quelques jours après une levée de 5 Md$, Isomorphic Labs annonce un partenariat avec Merck pour la découverte de médicaments par IA. Impact : accélération de l'adoption de l'IA structurale (AlphaFold-based) dans la R&amp;D — signal fort sur la consolidation des plateformes IA en drug design.
-🔗 https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise</p>
-<p><strong>Vas Narasimhan (Novartis/Anthropic) mise sur l'IA pour réduire la « latence biologique »</strong>
-Le CEO de Novartis, également administrateur d'Anthropic, articule une vision où l'IA compresse les délais entre découverte et preuve clinique. Impact : positionnement stratégique de Novartis sur l'IA générative appliquée à la biologie — à intégrer dans le benchmark concurrentiel des plateformes IA R&amp;D.
-🔗 https://www.fiercebiotech.com/biotech/anthropic-board-director-vas-narasimhan-bets-ai-can-help-novartis-solve-biological-latency</p>
-<p><strong>Les dépenses santé en IA dépassent tous les autres secteurs (rapport 2026)</strong>
-Un rapport sectoriel confirme que le healthcare est désormais le premier secteur mondial en dépenses IA. Impact : pression accrue sur les directions IT pharma pour démontrer le ROI et la gouvernance des investissements IA, notamment face aux régulateurs (FDA AI/ML framework).
-🔗 https://endpoints.news/healthcare-spending-on-ai-surpasses-other-sectors-report-says/</p>
-<p><strong>Opinion STAT : si la bulle IA éclate, les soins de santé seront sévèrement touchés</strong>
-Une tribune souligne la dépendance croissante du secteur santé à des infrastructures IA fragiles et non régulées. Impact : alerte sur la gestion du risque fournisseur IA — pertinent pour les plans de continuité (BCP) et l'audit des dépendances technologiques critiques.
-🔗 https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss</p>
-<p><strong>FDA approuve Welgemda (BridgeBio) pour la dystrophie musculaire des ceintures</strong>
-Première approbation FDA dans la LGMD, ouvrant la voie aux thérapies géniques/protéiques pour maladies rares neuromusculaires. Impact : signal réglementaire positif pour les programmes de maladies rares — utile pour anticiper les standards de soumission dans des pathologies adjacentes.
-🔗 https://endpoints.news/fda-approves-bridgebio-rare-disease-drug-for-muscular-dystrophy</p>
-<p><strong>FDA crée un nouveau conseil de sécurité sous CBER pour vaccins et thérapies cellulaires/géniques</strong>
-La FDA institutionnalise une surveillance post-approbation renforcée des thérapies avancées. Impact : exigences accrues de pharmacovigilance et de reporting post-marketing pour les programmes ATMP — à intégrer dans les plans de soumission réglementaire dès la phase III.
-🔗 https://www.fiercepharma.com/pharma/fda-sets-new-safety-council-under-cber-keep-tabs-approved-vaccines-cell-and-gene-therapies</p>
-<hr />
-<h2>👁️ À surveiller</h2>
-<ol>
-<li>
-<p><strong>Exploitation des outils IA médicaux (MONAI zero-day)</strong> : la surface d'attaque des frameworks IA open source utilisés en R&amp;D pharma s'élargit rapidement — une politique de qualification et de patch management spécifique aux dépendances ML devient urgente.</p>
-</li>
-<li>
-<p><strong>Responsabilité partagée des agents IA autonomes</strong> : le gap de gouvernance entre fournisseurs et utilisateurs d'agents IA (souligné par BleepingComputer) est un angle mort réglementaire majeur, notamment pour les usages en pharmacovigilance et essais cliniques automatisés.</p>
-</li>
-<li>
-<p><strong>Convergence IA / Drug Discovery (Isomorphic + Merck, Novartis/Anthropic)</strong> : la compétition s'intensifie sur les plateformes IA de R&amp;D — un benchmark des solutions disponibles et une réflexion sur le build vs. buy s'imposent à horizon 6 mois.</p>
-</li>
-</ol>
-<hr />
-<h2>Annexe : collecte brute</h2>
-<h3>Cyber</h3>
-<ul>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html">OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html">Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal">CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal</a> — Dark Reading</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/">South Korea’s power giant KEPCO confirms data breach impacting 1.5 million</a> — BleepingComputer</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/">OpenRouter drops AI providers over leaked prompts and secrets</a> — BleepingComputer</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/">Microsoft Azure flaw exploited to steal customers' API credentials</a> — BleepingComputer</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/">Spanish LaLiga confirms hackers stole soccer fans’ personal data</a> — BleepingComputer</li>
-<li><strong>[priorité]</strong> <a href="https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors">Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors</a> — Dark Reading</li>
-<li><strong>[priorité]</strong> <a href="https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes">AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</a> — Dark Reading</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html">⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/">AI Agents Are Creating a Shared Responsibility Gap</a> — BleepingComputer</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html">Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html">Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html">N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA Adds Two Known Exploited Vulnerabilities to Catalog</a> — CISA Advisories</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html">Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html">Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html">AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms</a> — The Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/">CISA flags critical Cisco RCE flaw as actively exploited in attacks</a> — BleepingComputer</li>
-<li><a href="https://isc.sans.edu/diary/rss/33550">Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)</a> — SANS ISC</li>
-<li><a href="https://isc.sans.edu/diary/rss/33552">ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)</a> — SANS ISC</li>
-<li><a href="https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure">Industrial Serial Gateways Broadcast That They're Insecure</a> — Dark Reading</li>
-<li><a href="https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise">US Cyber Director Pick Signals Shift Toward Expertise</a> — Dark Reading</li>
-<li><a href="https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html">Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access</a> — The Hacker News</li>
-<li><a href="https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/">GlobeTopper loses $2.5 million after hackers steal $70k in gift cards</a> — BleepingComputer</li>
-<li><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/">Microsoft testing fix for Windows 11 Bluetooth audio quality drops</a> — BleepingComputer</li>
-<li><a href="https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/">Call center operator gets 8 years for helping scam 30,000 Americans</a> — BleepingComputer</li>
-<li><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/">Microsoft confirms Windows printing issues affecting Forcepoint users</a> — BleepingComputer</li>
-</ul>
-<h3>IT / Tech</h3>
-<ul>
-<li><strong>[priorité]</strong> <a href="https://davidtemkin.github.io/declarelang/">Declare is a UI language for you and your AI</a> — Hacker News</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/ai-and-ml/2026/11/24/anthropic-says-claude-solved-an-age-old-math-problem-but-the-written-proof-is-250000-pages-of-slop/5311775">Anthropic says Claude solved an age-old math problem, but the written proof is 250,000 pages of slop</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/ai-and-ml/2026/11/23/amazon-scoops-up-ai-accelerator-tech-to-keep-chips-busy-at-all-times/5311754">Amazon scoops up AI accelerator tech to keep chips busy at all times</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722">Critical Cisco remote code execution bug under attack</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/cyber-crime/2026/11/23/british-retailer-next-downplays-data-breach-at-tech-supplier/5311684">British retailer Next downplays data breach at tech supplier</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458">Everything going down at once wasn't evidence of a conspiracy – but the truth may be scarier</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573">Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right</a> — The Register</li>
-<li><strong>[priorité]</strong> <a href="https://www.theregister.com/applications/2026/11/23/airbus-may-be-leaving-microsoft-office-but-for-its-36000-defense-staff-office-isnt-leaving-them/5311325">Airbus may be leaving Microsoft Office, but for its 36,000 defense staff, Office isn't leaving them</a> — The Register</li>
-<li><a href="https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html">India's opposition storms Meta's offices to get its Instagram accounts back</a> — Hacker News</li>
-<li><a href="https://www.phoronix.com/review/amd-epyc-9006-7601">AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean in Less Than 10 Years</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/security/2026/11/24/orgs-that-leak-data-prioritize-corporate-interests-over-customers-says-have-i-been-pwneds-troy-hunt/5311802">Orgs that leak data ‘prioritize corporate interests over customers’ says Have I Been Pwned’s Troy Hunt</a> — The Register</li>
-<li><a href="https://github.com/GenesisAgentInfra/genesis">Show HN: Genesis Map – Visualize your agent's changes. See where they can break</a> — Hacker News</li>
-<li><a href="https://salvageyarddrone.wordpress.com/">Drone Maps of Salvage Yards</a> — Hacker News</li>
-<li><a href="https://qsantos.fr/2026/11/19/making-a-dumb-tv-just-smart-enough/">Making a dumb TV just smart enough</a> — Hacker News</li>
-<li><a href="https://github.com/CeleritasCelery/rune">Rune: Rust VM for Emacs</a> — Hacker News</li>
-<li><a href="https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription">New York Bans Subscription and Post-Purchase Fees on Cars</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795">Cisco and OpenAI pitch eBPF kernel plugins as the way to tame the patchpocalypse</a> — The Register</li>
-<li><a href="https://cobalt27.dev/">The Power of GraphQL, Without GraphQL</a> — Hacker News</li>
-<li><a href="https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/">The search for a top dark matter candidate</a> — Hacker News</li>
-<li><a href="https://viktorkrapivin.com/blog/nano5g-priv-prvd">Freeing the iPod Nano 5G</a> — Hacker News</li>
-<li><a href="https://stalw.art/blog/microsoft-exchange-replacement/">Stalwart is now a drop-in replacement for Microsoft Exchange</a> — Hacker News</li>
-<li><a href="https://arxiv.org/abs/2602.20031">Latent Introspection: LLMs Can Detect Prior Concept Injections</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/security/2026/11/23/inception-possibly-a-shinyhunters-reboot-claims-seven-victims-in-a-week/5311768">Inception - possibly a ShinyHunters reboot - claims seven victims in a week</a> — The Register</li>
-<li><a href="https://www.bored.com/">Bored.com: Fun, interesting and cool websites to explore when bored</a> — Hacker News</li>
-<li><a href="https://github.com/zed-industries/gpui">GPUI is getting its own repository</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/security/2026/11/23/bluetooth-brakes-are-broken-as-researchers-find-anyone-can-control-them/5311748">Bluetooth brakes are broken as researchers find anyone can control them</a> — The Register</li>
-<li><a href="https://arm.jonpalmisc.com/">Per Arm's request, this site will be discontinued on 4 December 2026 :(</a> — Hacker News</li>
-<li><a href="https://blog.kagi.com/kagi-mail-public-beta">Kagi Mail (public beta)</a> — Hacker News</li>
-<li><a href="https://twitter.com/ylecun/status/2124550037912920090">"Dario is hyping the dangers so OSS models are illegal and he stays in control"</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/security/2026/11/23/bulgaria-evicts-cyber-snoops-who-lurked-inside-government-networks-for-5-years/5311629">Bulgaria evicts cyber snoops who lurked inside government networks for 5 years</a> — The Register</li>
-<li><a href="https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656">Microsoft mega outage: Report reveals testing gaps and emails that never arrived</a> — The Register</li>
-<li><a href="https://ladybird.org/posts/alpha/">Ladybird is now in alpha</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/systems/2026/11/23/nvidia-board-puts-jensen-huang-back-as-boss/5311674">Nvidia board puts Jensen Huang back as boss</a> — The Register</li>
-<li><a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html">Nvidia Reinstates Jensen Huang as CEO</a> — Hacker News</li>
-<li><a href="https://www.theregister.com/off-prem/2026/11/23/trump-says-he-wont-allow-us-companies-to-build-datacenters-abroad/5311640">Trump says he won't allow US companies to build datacenters abroad</a> — The Register</li>
-<li><a href="https://www.theregister.com/saas/2026/11/23/new-outlooks-attachment-issues-sent-users-into-the-arms-of-its-predecessor/5311576">New Outlook's attachment issues sent users into the arms of its predecessor</a> — The Register</li>
-<li><a href="https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598">Norway links energy firm cyberattacks to critical Azure API Management flaw</a> — The Register</li>
-<li><a href="https://www.theregister.com/public-sector/2026/11/23/capita-ceo-leaves-following-pensions-contract-disaster/5311585">Capita CEO leaves following pensions contract disaster</a> — The Register</li>
-<li><a href="https://www.theregister.com/os-platforms/2026/11/23/old-school-linux-desktops-find-fresh-routes-to-wayland/5311349">Old-school Linux desktops find fresh routes to Wayland</a> — The Register</li>
-<li><a href="https://www.theregister.com/columnists/2026/11/23/when-microsoft-apple-and-the-faa-cant-keep-it-up-its-a-system-of-a-down/5311363">When Microsoft, Apple, and the FAA can't keep it up, it's a system of a down</a> — The Register</li>
-<li><a href="https://www.theregister.com/science/2026/11/23/software-issues-have-even-reached-mercury-as-bepicolombo-probe-arrives-in-uncertain-state/5311554">Software issues have even reached Mercury as BepiColombo probe arrives in uncertain state</a> — The Register</li>
-</ul>
-<h3>Pharma / Santé</h3>
-<ul>
-<li><strong>[priorité]</strong> <a href="https://www.statnews.com/2026/11/23/fda-approves-bridgebio-lgmd-drug-welgemda/?utm_campaign=rss">STAT+: Limb-girdle muscular dystrophy gets its first FDA-approved drug, from BridgeBio</a> — STAT News</li>
-<li><strong>[priorité]</strong> <a href="https://endpoints.news/capricor-says-it-will-challenge-fdas-rejection-of-duchenne-therapy/">Capricor says it will challenge FDA's rejection of Duchenne therapy</a> — Endpoints News</li>
-<li><strong>[priorité]</strong> <a href="https://endpoints.news/fda-approves-bridgebio-rare-disease-drug-for-muscular-dystrophy/">FDA approves BridgeBio rare disease drug for muscular dystrophy</a> — Endpoints News</li>
-<li><strong>[priorité]</strong> <a href="https://endpoints.news/optum-rx-ceo-bets-people-are-ready-to-shop-for-their-prescriptions/">Optum Rx CEO bets people are ready to shop for their prescriptions</a> — Endpoints News</li>
-<li><strong>[priorité]</strong> <a href="https://endpoints.news/healthcare-spending-on-ai-surpasses-other-sectors-report-says/">Healthcare spending on AI surpasses other sectors, report says</a> — Endpoints News</li>
-<li><strong>[priorité]</strong> <a href="https://endpoints.news/roche-wins-second-fda-approval-for-breast-cancer-pill-opening-up-bigger-market/">Roche wins second FDA approval for breast cancer pill, opening up bigger market</a> — Endpoints News</li>
-<li><strong>[priorité]</strong> <a href="https://www.statnews.com/pharmalot/2026/11/23/fda-rejects-capricor-duchenne-drug-lilly-acquires-loqus23-therapeutics/?utm_campaign=rss">STAT+: Pharmalittle: We’re reading about Capricor’s Duchenne drug, Lilly’s 15th acquisition of 2026, and more</a> — STAT News</li>
-<li><strong>[priorité]</strong> <a href="https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss">Opinion: If the AI bubble bursts, it could create a serious problem for health care</a> — STAT News</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/bridgebio-breaks-ground-inherited-muscle-disorder-1st-3-hoped-fda-approvals-comes-through"><a href="https://www.fiercepharma.com/pharma/bridgebio-breaks-ground-inherited-muscle-disorder-1st-3-hoped-fda-approvals-comes-through" hreflang="en">BridgeBio breaks ground in inherited muscle disorder as first of 3 hoped-for FDA approvals arrives</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/roche-opens-key-early-stage-breast-cancer-market-oral-serds-wilserdly-fda-nod"><a href="https://www.fiercepharma.com/pharma/roche-opens-key-early-stage-breast-cancer-market-oral-serds-wilserdly-fda-nod" hreflang="en">Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/fda-delay-sends-savara-stocks-plummeting-analysts-point-agency-bandwidth-issues"><a href="https://www.fiercepharma.com/pharma/fda-delay-sends-savara-stocks-plummeting-analysts-point-agency-bandwidth-issues" hreflang="en">As FDA delay sent Savara stock tumbling, analysts point to potential agency 'bandwidth issues'</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/mapping-psychedelics-commercial-summit"><a href="https://www.fiercepharma.com/pharma/mapping-psychedelics-commercial-summit" hreflang="en">Mapping psychedelics’ commercial summit</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/fda-sets-new-safety-council-under-cber-keep-tabs-approved-vaccines-cell-and-gene-therapies"><a href="https://www.fiercepharma.com/pharma/fda-sets-new-safety-council-under-cber-keep-tabs-approved-vaccines-cell-and-gene-therapies" hreflang="en">FDA sets up new safety council to keep tabs on approved vaccines, cell and gene therapies</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/ivonescimab-fda-rejection-pfizer-vivo-car-t-deal-china-fires-scientists-fatal-gene-trial"><a href="https://www.fiercepharma.com/pharma/ivonescimab-fda-rejection-pfizer-vivo-car-t-deal-china-fires-scientists-fatal-gene-trial" hreflang="en">Fierce Pharma Asia—Ivonescimab’s FDA snub; Pfizer’s in vivo CAR-T deal; China fires scientists in fatal gene trial</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/sanofi-snags-fda-nod-become-first-neurologic-treatment-rare-gd3"><a href="https://www.fiercepharma.com/pharma/sanofi-snags-fda-nod-become-first-neurologic-treatment-rare-gd3" hreflang="en">Sanofi gets Genzyme asset across FDA finish line with key nod in Gaucher type 3</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/pharma/regeneron-breaks-through-neurology-barrier-fda-nod-crowded-myasthenia-gravis"><a href="https://www.fiercepharma.com/pharma/regeneron-breaks-through-neurology-barrier-fda-nod-crowded-myasthenia-gravis" hreflang="en">Regeneron breaks into neurology with FDA nod in crowded myasthenia gravis</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/marketing/jj-draws-fda-rebuke-misstating-inlexzos-bladder-sparing-benefits"><a href="https://www.fiercepharma.com/marketing/jj-draws-fda-rebuke-misstating-inlexzos-bladder-sparing-benefits" hreflang="en">J&amp;J draws FDA rebuke for misstating Inlexzo’s bladder-sparing benefits</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercepharma.com/sponsored/ais-real-prize-building-tomorrows-ci-capability"><a href="https://www.fiercepharma.com/sponsored/ais-real-prize-building-tomorrows-ci-capability" hreflang="en">AI’s Real Prize: Building Tomorrow’s CI Capability</a></a> — Fierce Pharma</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/invivyd-aims-q127-approval-submission-after-pemgarda-successor-shows-potential-phase-3"><a href="https://www.fiercebiotech.com/biotech/invivyd-aims-q127-approval-submission-after-pemgarda-successor-shows-potential-phase-3" hreflang="en">Invivyd aims for Q1’27 submission after Pemgarda successor shows potential in phase 3</a></a> — Fierce Biotech</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/capricor-weathers-second-dmd-cell-therapy-snub-fda-alleges-serious-data-integrity-concerns"><a href="https://www.fiercebiotech.com/biotech/capricor-weathers-second-dmd-cell-therapy-snub-fda-alleges-serious-data-integrity-concerns" hreflang="en">Capricor weathers second DMD cell therapy snub as FDA alleges 'serious' data integrity concerns</a></a> — Fierce Biotech</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/fda-delays-belites-eye-disease-pill-decision-three-months-may"><a href="https://www.fiercebiotech.com/biotech/fda-delays-belites-eye-disease-pill-decision-three-months-may" hreflang="en">FDA pushes decision on Belite’s eye disease pill back to May</a></a> — Fierce Biotech</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/chutes-ladders-teva-loses-rd-head"><a href="https://www.fiercebiotech.com/biotech/chutes-ladders-teva-loses-rd-head" hreflang="en">Chutes &amp; Ladders—Teva loses R&amp;D head as innovation pivot advances</a></a> — Fierce Biotech</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/anthropic-board-director-vas-narasimhan-bets-ai-can-help-novartis-solve-biological-latency"><a href="https://www.fiercebiotech.com/biotech/anthropic-board-director-vas-narasimhan-bets-ai-can-help-novartis-solve-biological-latency" hreflang="en">Anthropic board director Vas Narasimhan bets AI can help Novartis solve ‘biological latency’</a></a> — Fierce Biotech</li>
-<li><strong>[priorité]</strong> <a href="https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise"><a href="https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise" hreflang="en">Isomorphic adds Merck to AI drug discovery roster days after $5B raise</a></a> — Fierce Biotech</li>
-<li><a href="https://endpoints.news/cms-reveals-medicares-negotiated-drug-prices-for-2028/">CMS reveals Medicare's negotiated drug prices for 2028</a> — Endpoints News</li>
-<li><a href="https://www.statnews.com/2026/11/23/medicare-drug-price-negotiations-announcement-third-round/?utm_campaign=rss">STAT+: Medicare estimates $9.2 billion in savings from third round of negotiated drug prices</a> — STAT News</li>
-<li><a href="https://endpoints.news/house-committee-issues-final-report-on-us-china-biotech-race/">House committee issues final report on US-China biotech race</a> — Endpoints News</li>
-<li><a href="https://endpoints.news/arcus-stops-phase-3-study-of-cd73-inhibitor-novartis-leqvio-eases-heart-event-risk/">Arcus stops Phase 3 study of CD73 inhibitor; Novartis' Leqvio eases heart event risk</a> — Endpoints News</li>
-<li><a href="https://endpoints.news/avenzo-begins-public-life-seeks-to-rival-bristol-myers-egfrxher3-bispecific/">Avenzo begins public life, seeks to rival Bristol Myers' EGFRxHER3 bispecific</a> — Endpoints News</li>
-<li><a href="https://www.statnews.com/2026/11/23/biotech-news-a-big-win-for-potential-dupixent-competitor-eczema-treatment/?utm_campaign=rss">STAT+: A big win for a potential competitor for Dupixent eczema treatment</a> — STAT News</li>
-<li><a href="https://www.statnews.com/2026/11/23/health-news-preventive-services-panel-votes-cast-in-private/?utm_campaign=rss">At first preventive services panel meeting in more than a year, votes are cast in private</a> — STAT News</li>
-<li><a href="https://www.statnews.com/2026/11/23/invivyd-covid-monoclonal-antibody-declaration-trial-vyd2311/?utm_campaign=rss">STAT+: Invivyd reports positive results in Sisyphean Covid antibody quest</a> — STAT News</li>
-<li><a href="https://endpoints.news/kymeras-stat6-degrader-clears-mid-stage-test-in-atopic-dermatitis/">Kymera’s STAT6 degrader clears mid-stage test in atopic dermatitis</a> — Endpoints News</li>
-<li><a href="https://endpoints.news/after-14b-intra-cellular-success-sharon-mates-returns-with-new-biotech-ritzey-therapeutics/">After $14B Intra-Cellular success, Sharon Mates returns with new biotech Ritzey Therapeutics</a> — Endpoints News</li>
-<li><a href="https://www.statnews.com/2026/11/23/kymera-therapeutics-eczema-trial-success-potential-dupixent-rival/?utm_campaign=rss">STAT+: Kymera Therapeutics reports mid-stage eczema trial success for would-be Dupixent rival</a> — STAT News</li>
-<li><a href="https://endpoints.news/lilly-buys-huntingtons-startup-loqus23-for-up-to-725m/">Lilly buys Huntington's startup LoQus23 for up to $725M</a> — Endpoints News</li>
-<li><a href="https://www.statnews.com/2026/11/23/caronilex-dual-targeting-car-t-overcomes-myeloma-resistance/?utm_campaign=rss">STAT+: New biotech aims to develop next generation CAR-T for multiple myeloma</a> — STAT News</li>
-<li><a href="https://www.statnews.com/2026/11/23/genmab-cancer-drugs-oncology-clinical-trials/?utm_campaign=rss">STAT+: A string of wins with cancer drugs sets Genmab up for its next chapter</a> — STAT News</li>
-<li><a href="https://www.statnews.com/2026/11/23/foia-scientific-research-china-legal-loophole/?utm_campaign=rss">Opinion: A Chinese research entity FOIA’d my scientific work. I had to give it to them</a> — STAT News</li>
-<li><a href="https://www.statnews.com/2026/11/23/ada-convention-fallout-will-turmoil-impact-patients-research/?utm_campaign=rss">As diabetes association’s turmoil continues, what does it mean for patients?</a> — STAT News</li>
-<li><a href="https://www.fiercepharma.com/marketing/novo-nets-nba-partnership-courting-health-education-philadelphia-76ers"><a href="https://www.fiercepharma.com/marketing/novo-nets-nba-partnership-courting-health-education-philadelphia-76ers" hreflang="en">Novo nets NBA partnership, courting health education with the Philadelphia 76ers</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/breckenridge-recalls-one-lot-beta-blockers-after-suspected-metal-contamination"><a href="https://www.fiercepharma.com/pharma/breckenridge-recalls-one-lot-beta-blockers-after-suspected-metal-contamination" hreflang="en">Breckenridge recalls US beta-blocker batch after suspected metal contamination</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/novartis-girds-5b-leqvio-sales-forecast-early-look-cardiovascular-disease-ph-3"><a href="https://www.fiercepharma.com/pharma/novartis-girds-5b-leqvio-sales-forecast-early-look-cardiovascular-disease-ph-3" hreflang="en">Novartis girds $5B Leqvio sales forecast with early look at cardiovascular disease ph. 3 data</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/marketing/big-pharmas-ride-gta-vis-promotional-coattails-tribute-global-phenomenon"><a href="https://www.fiercepharma.com/marketing/big-pharmas-ride-gta-vis-promotional-coattails-tribute-global-phenomenon" hreflang="en">Big pharmas ride GTA VI’s promotional coattails in tribute to global phenomenon</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026-h2"><a href="https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026-h2" hreflang="en">Regulatory tracker: Novo's Sogroya wins 4th label expansion this year</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight"><a href="https://www.fiercepharma.com/pharma/merck-scores-us-german-wins-over-halozyme-keytruda-qlex-patent-fight" hreflang="en">Merck scores US, German wins over Halozyme in Keytruda Qlex patent fight</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial"><a href="https://www.fiercepharma.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial" hreflang="en">Merck’s TROP2 ADC extends survival in pivotal gastroesophageal cancer trial</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill"><a href="https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill" hreflang="en">The Oral GLP-1 Tracker: Foundayo holds steady as Wegovy pill takes a 5% dip</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/another-215-layoffs-linked-novos-new-jersey-hq"><a href="https://www.fiercepharma.com/pharma/another-215-layoffs-linked-novos-new-jersey-hq" hreflang="en">Another 215 layoffs linked to Novo's New Jersey HQ</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/marketing/biogen-unblurs-life-friedreich-ataxia-patient-centered-skyclarys-campaign"><a href="https://www.fiercepharma.com/marketing/biogen-unblurs-life-friedreich-ataxia-patient-centered-skyclarys-campaign" hreflang="en">Biogen unblurs life with Friedreich ataxia in patient-centered Skyclarys campaign</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/facing-down-dupixent-cliff-sanofi-mulls-buyout-insmed-and-its-blockbuster-be-brinsupri"><a href="https://www.fiercepharma.com/pharma/facing-down-dupixent-cliff-sanofi-mulls-buyout-insmed-and-its-blockbuster-be-brinsupri" hreflang="en">Facing down Dupixent cliff, Sanofi mulls buyout of Insmed and its blockbuster-to-be Brinsupri: Bloomberg</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/novartis-staring-down-167b-post-2030-patent-cliff-cuts-mid-term-growth-forecast"><a href="https://www.fiercepharma.com/pharma/novartis-staring-down-167b-post-2030-patent-cliff-cuts-mid-term-growth-forecast" hreflang="en">Novartis CEO, staring down $16.7B post-2030 patent cliff, challenges Wall Street consensus</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/pharma/arcera-ponies-1b-innogens-china-approved-glp-1"><a href="https://www.fiercepharma.com/pharma/arcera-ponies-1b-innogens-china-approved-glp-1" hreflang="en">Arcera strikes $1B+ pact to license Innogen's approved GLP-1 outside China</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/manufacturing/lotte-inks-production-deal-cdmo-preps-open-33b-south-korean-plant"><a href="https://www.fiercepharma.com/manufacturing/lotte-inks-production-deal-cdmo-preps-open-33b-south-korean-plant" hreflang="en">CDMO Lotte inks commercial production deal as work on South Korean plant wraps</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercepharma.com/biotech/novartis-ceo-argues-shareholders-happy-overall-calls-coins-act-adjustment"><a href="https://www.fiercepharma.com/biotech/novartis-ceo-argues-shareholders-happy-overall-calls-coins-act-adjustment" hreflang="en">Novartis CEO argues shareholders ‘happy overall’ with strategy, calls for COINS Act adjustment</a></a> — Fierce Pharma</li>
-<li><a href="https://www.fiercebiotech.com/biotech/select-committee-china-makes-final-push-us-biotech-vs-china"><a href="https://www.fiercebiotech.com/biotech/select-committee-china-makes-final-push-us-biotech-vs-china" hreflang="en">House panel pushes to reverse 'hollowing out' of US biotech amid China's rise</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy"><a href="https://www.fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy" hreflang="en">Kymera’s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/arcus-halts-phase-3-study-cd73-inhibitor-looked-destined-fail"><a href="https://www.fiercebiotech.com/biotech/arcus-halts-phase-3-study-cd73-inhibitor-looked-destined-fail" hreflang="en">Arcus halts phase 3 pancreatic cancer study of CD73 inhibitor that looked destined to fail</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/led-founders-jj-acquired-intra-cellular-ritzey-debuts-112m"><a href="https://www.fiercebiotech.com/biotech/led-founders-jj-acquired-intra-cellular-ritzey-debuts-112m" hreflang="en">Led by founders of J&amp;J-acquired Intra-Cellular, Ritzey debuts with $112M for DYRK1A inhibitors</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/eli-lilly-inks-725m-loqus23-deal-zero-huntingtons-target"><a href="https://www.fiercebiotech.com/biotech/eli-lilly-inks-725m-loqus23-deal-zero-huntingtons-target" hreflang="en">Lilly buys preclinical LoQus23 in $725M deal to zero in on Huntington’s target</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/medtech/danaher-teams-microsoft-boost-experimental-execution"><a href="https://www.fiercebiotech.com/medtech/danaher-teams-microsoft-boost-experimental-execution" hreflang="en">Danaher teams up with Microsoft to boost ‘experimental execution’</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial"><a href="https://www.fiercebiotech.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial" hreflang="en">Merck’s TROP2 ADC extends survival in pivotal gastroesophageal cancer trial</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/research/researchers-uncover-plastics-present-dementia-brains-after-death"><a href="https://www.fiercebiotech.com/research/researchers-uncover-plastics-present-dementia-brains-after-death" hreflang="en">Researchers may have to ‘revise a lot’ of theories about dementia after uncovering plastics in brain</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/its-very-health-sector-biopharma-gathers-london-ma-shines-will-china-clouds-loom"><a href="https://www.fiercebiotech.com/biotech/its-very-health-sector-biopharma-gathers-london-ma-shines-will-china-clouds-loom" hreflang="en">‘It’s a very healthy sector’: Biopharma gathers in London as M&amp;A shines and China clouds loom</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/bausch-lomb-and-celldex-rocked-phase-2-flops"><a href="https://www.fiercebiotech.com/biotech/bausch-lomb-and-celldex-rocked-phase-2-flops" hreflang="en">Bausch + Lomb and Celldex rocked by respective phase 2 flops</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/cro/crown-stays-put-204m-adicon-deal-collapses"><a href="https://www.fiercebiotech.com/cro/crown-stays-put-204m-adicon-deal-collapses" hreflang="en">Crown Biosciences stays put as $204M Adicon deal falls through</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/vaccine-biotech-evaxion-progressing-only-oncology-assets-rd-refocus"><a href="https://www.fiercebiotech.com/biotech/vaccine-biotech-evaxion-progressing-only-oncology-assets-rd-refocus" hreflang="en">Vaccine biotech Evaxion halts infectious disease, autoimmune work to focus on oncology</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/nchroma-halves-headcount-calls-time-trial-potential-hbv-cure"><a href="https://www.fiercebiotech.com/biotech/nchroma-halves-headcount-calls-time-trial-potential-hbv-cure" hreflang="en">nChroma halves headcount, calls time on trial of potential HBV ‘cure’</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/teva-loses-rd-head-eric-hughes-amid-push-grow-innovative-medicines-business"><a href="https://www.fiercebiotech.com/biotech/teva-loses-rd-head-eric-hughes-amid-push-grow-innovative-medicines-business" hreflang="en">Teva loses R&amp;D head Eric Hughes amid push to grow innovative medicines business</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26"><a href="https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26" hreflang="en">Fierce Biotech Fundraising Tracker '26: VitriVax scores $87M; Ansa adds $71.5M series C</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/abbvie-busts-move-disco-25b-pact-aimed-bispecific-discovery"><a href="https://www.fiercebiotech.com/biotech/abbvie-busts-move-disco-25b-pact-aimed-bispecific-discovery" hreflang="en">AbbVie busts a move with Disco in $2.5B dance aimed at bispecific discovery</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/biotech/novartis-ceo-argues-shareholders-happy-overall-calls-coins-act-adjustment"><a href="https://www.fiercebiotech.com/biotech/novartis-ceo-argues-shareholders-happy-overall-calls-coins-act-adjustment" hreflang="en">Novartis CEO argues shareholders ‘happy overall’ with strategy, calls for COINS Act adjustment</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/medtech/majority-rate-home-diagnostic-tests-very-helpful-just-33-accuracy-dnv-survey"><a href="https://www.fiercebiotech.com/medtech/majority-rate-home-diagnostic-tests-very-helpful-just-33-accuracy-dnv-survey" hreflang="en">Majority rate home diagnostic tests ‘very helpful,’ but just 33% for accuracy: DNV survey</a></a> — Fierce Biotech</li>
-<li><a href="https://www.fiercebiotech.com/medtech/less-year-job-everett-cunningham-steps-down-quanterix-ceo"><a href="https://www.fiercebiotech.com/medtech/less-year-job-everett-cunningham-steps-down-quanterix-ceo" hreflang="en">Less than a year into the job, Everett Cunningham steps down as Quanterix CEO</a></a> — Fierce Biotech</li>
 </ul>]]></description>
     </item>
   </channel>
